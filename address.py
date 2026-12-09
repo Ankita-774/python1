@@ -1,0 +1,1 @@
+print('I am Ankita Seth. I am from Pathar pratima.')
